@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0.0",
+  "audit_name": "DROIDVAULT-COMPLETE-AUDIT",
+  "generated_at_ist": "2026-12-20T17:16:00+05:30",
+  "mode": "read_only_audit",
+  "sanitized": true,
+  "private_mapping_location": "<PRIVATE_SCRATCH>/private_mapping.json",
+  "device": {
+    "device_token": "<ANDROID_DEVICE>",
+    "serial_token": "<DEVICE_SERIAL>",
+    "os": "Android 12 (API 31)",
+    "security_patch": "2024-04-05",
+    "adb_status": "authorized",
+    "multi_app_user_999": "system_packages_only_14",
+    "ram_expansion_enabled": false
+  },
+  "phone_storage_accounting": {
+    "data_total_kib": 113185424,
+    "data_total_gib": 107.94,
+    "baseline_used_kib": 103838788,
+    "baseline_used_gib": 99.03,
+    "baseline_free_kib": 7038748,
+    "baseline_free_gib": 6.71,
+    "baseline_used_pct": 94,
+    "baseline_write_speed_kbs": 9575,
+    "current_used_kib": 70670368,
+    "current_used_gib": 67.40,
+    "current_free_kib": 40223552,
+    "current_free_gib": 38.36,
+    "current_used_pct": 64,
+    "net_freed_kib": 33184804,
+    "net_freed_gib": 31.65
+  },
+  "cleanup_operations": [
+    {
+      "id": "ACT-015",
+      "time_ist": "2026-12-20 15:27-15:30",
+      "scope": "16 verified folders + DIR_021 root images (phone only)",
+      "files_deleted": 4727,
+      "files_missing_trashed": 503,
+      "failures": 0,
+      "freed_kib": 20122056,
+      "freed_gib": 19.19,
+      "laptop_backup_modified": false
+    },
+    {
+      "id": "ACT-018",
+      "time_ist": "2026-12-20 16:45-16:49",
+      "scope": "FILE_WA_DB_001..003 + DIR_048 contents (phone only)",
+      "files_deleted": "3 DBs + all DIR_048 contents",
+      "failures": 0,
+      "freed_kib": 10674040,
+      "freed_gib": 10.18,
+      "note": "DIR_048 recreated 36 tiny files (544 KiB) by 17:15 IST; FILE_WA_DB_004 kept"
+    },
+    {
+      "id": "ACT-021",
+      "time_ist": "2026-12-20 17:05",
+      "scope": "Browser A/B hidden partials + DIR_050 archive blobs (phone only)",
+      "files_deleted": 144,
+      "failures": 0,
+      "freed_kib": 2375704,
+      "freed_gib": 2.27,
+      "sparse_correction_validated": true
+    }
+  ],
+  "laptop_backup": {
+    "root_token": "<BACKUP_ROOT>",
+    "total_files_live": 142349,
+    "total_bytes_live": 52594467624,
+    "total_gib_live": 48.982,
+    "volume_used_gib": 217.21,
+    "volume_free_gib": 82.79,
+    "session_copied_files": 450,
+    "session_copied_photos": 428,
+    "session_copied_videos": 22,
+    "session_copied_documents": 0,
+    "session_copied_other": 0,
+    "session_copied_bytes": 3044963437,
+    "session_copied_gib": 2.836,
+    "session_skipped_duplicates": 3782,
+    "session_failed_transfers": 0,
+    "session_overwrites": 0,
+    "sha256_verified_approved_scope": 4232,
+    "sha256_verified_predelete_extra": 2119,
+    "sha256_total_verified": 6351,
+    "sha256_mismatches": 0,
+    "internal_duplicates_dir_001": {
+      "groups": 14,
+      "redundant_files": 15,
+      "redundant_mib": 126.3
+    }
+  },
+  "unresolved_targets": [
+    { "id": "DIR_016", "status": "not_found" },
+    { "id": "DIR_017", "status": "not_found" },
+    { "id": "GALLERY_FAVORITES", "status": "blocked_non_root_adb", "dir_018_files": 0, "mediastore_is_favorite_count": 0 }
+  ],
+  "primary_messaging_live_dir_047": {
+    "approx_total_gib": 24.06,
+    "video_kb": 5211164,
+    "voice_notes_kb": 4280832,
+    "voice_notes_files": 112121,
+    "stickers_kb": 4181380,
+    "stickers_files": 58584,
+    "database_kept_kb": 3516648,
+    "images_kb": 2654364,
+    "documents_kb": 2545916,
+    "links_kb": 1776208,
+    "backups_stickers_kb": 425192,
+    "shared_kb": 227076,
+    "audio_kb": 208716,
+    "excluded_stickers_kb": 94644,
+    "sticker_thumbs_kb": 20072
+  },
+  "github_audit": {
+    "workspace_token": "<WORKSPACE_ROOT>",
+    "local_git_initialized": false,
+    "local_remote_configured": false,
+    "remote_token": "<REMOTE_REPO>",
+    "remote_exists": true,
+    "remote_visibility": "public",
+    "remote_default_branch": "main",
+    "remote_size_kb": 0,
+    "remote_empty": true,
+    "remote_created_utc": "2026-12-20T11:41:31Z",
+    "remote_name_confirmed_intentional": true,
+    "commits_created": 0,
+    "pushed": false,
+    "sensitive_data_exposed": false
+  },
+  "estimated_additional_recoverable": {
+    "low_risk_leftovers_and_caches_gib": 4.6,
+    "internal_app_caches_gib_range": [0.5, 1.0],
+    "already_verified_offload_gib": 1.8,
+    "dir_047_review_gib_range": [5.0, 15.0],
+    "unverified_albums_and_apps_gib_range": [3.0, 7.0]
+  }
+}
